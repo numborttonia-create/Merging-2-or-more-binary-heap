@@ -1,0 +1,22 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<int> heap1 = {10, 20, 30};
+    vector<int> heap2 = {5, 15, 25};
+
+    vector<int> merged;
+
+    for(int x : heap1)
+        merged.push_back(x);
+
+    for(int x : heap2)
+        merged.push_back(x);
+
+    cout << "Merged Heap Elements: ";
+    for(int x : merged)
+        cout << x << " ";
+
+    return 0;
+}
